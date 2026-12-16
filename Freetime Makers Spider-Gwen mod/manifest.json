@@ -1,5 +1,5 @@
 {
-  "name": "resithegoldens Spider-Gwen mod",
+  "name": "Freetime Makers Spider-Gwen mod",
   "description": "This is an mod about Spider-Gwen.",
   "developer": {
     "name": "Freetime Maker"
@@ -99,5 +99,5 @@
     },
     "schema_version": 1
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }
