@@ -1,0 +1,531 @@
+/*
+	YouTube GX (c) LimitFinity 2023
+*/
+
+#cinematics.ytd-watch-flexy {
+	display: none;
+}
+
+html[dark], [dark] {
+	--yt-spec-base-background: env(-opera-gx-background-color) !important;
+	--yt-spec-brand-background-primary: env(-opera-gx-background-color) !important;
+	--ytd-searchbox-legacy-border-color: hsl(env(-opera-gx-accent-color-h), 60%, 28.82%) !important;
+	--ytd-searchbox-legacy-button-border-color: hsl(env(-opera-gx-accent-color-h), 60%, 28.82%) !important;
+	--ytd-searchbox-legacy-button-hover-border-color: hsl(env(-opera-gx-accent-color-h), 80%, 14%) !important;
+	--ytd-searchbox-legacy-button-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 11%) !important;
+	--ytd-searchbox-legacy-button-hover-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 16%) !important;
+	--ytd-searchbox-background: hsl(env(-opera-gx-accent-color-h), 20%, 7%) !important;
+}
+
+html:not([dark]) {
+	--yt-spec-base-background: env(-opera-gx-background-color) !important;
+	--yt-spec-brand-background-primary: env(-opera-gx-background-color) !important;
+	--ytd-searchbox-legacy-border-color: hsl(env(-opera-gx-accent-color-h), 60%, 73.18%) !important;
+	--ytd-searchbox-legacy-button-border-color: hsl(env(-opera-gx-accent-color-h), 60%, 73.18%) !important;
+	--ytd-searchbox-legacy-button-hover-border-color: hsl(env(-opera-gx-accent-color-h), 80%, 87%) !important;
+	--ytd-searchbox-legacy-button-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 91%) !important;
+	--ytd-searchbox-legacy-button-hover-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 86%) !important;
+	--ytd-searchbox-background: hsl(env(-opera-gx-accent-color-h), 20%, 95%) !important;
+}
+
+body {
+	--yt-spec-brand-background-solid: env(-opera-gx-background-color) !important;
+	--yt-spec-brand-background-primary: env(-opera-gx-background-color) !important;
+	--yt-spec-general-background-a: env(-opera-gx-background-color) !important;
+	--yt-spec-call-to-action: env(-opera-gx-accent-color) !important;
+}
+
+ytd-searchbox[has-focus] #container.ytd-searchbox {
+	border: 1px solid hsl(env(-opera-gx-accent-color-h), 80%, 14%) !important;
+}
+
+.yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--filled:hover {
+	background-color: hsl(env(-opera-gx-accent-color-h), 80%, 40%) !important;
+}
+
+.yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--outline {
+	color: env(-opera-gx-accent-color) !important;
+	border-color: var(--yt-spec-outline);
+}
+
+ytd-watch-flexy[fullscreen] #player-theater-container, ytd-rich-grid-watch[fullscreen] #wide-player-container.ytd-rich-grid-watch, ytd-rich-grid-watch[fullscreen] #player-container.ytd-rich-grid-watch {
+	background: #000 !important;
+}
+
+tp-yt-paper-item.ytd-backstage-poll-renderer[selected] .progress-bar.ytd-backstage-poll-renderer {
+	background-color: hsl(env(-opera-gx-accent-color-h), 80%, 14%) !important;
+}
+
+#playhead.yt-clip-creation-scrubber-view {
+	background-color: env(-opera-gx-accent-color) !important;
+}
+
+#handles.yt-clip-creation-scrubber-view {
+	border: 4px solid hsl(env(-opera-gx-accent-color-h), 80%, 42%) !important;
+}
+
+.handle.yt-clip-creation-scrubber-view {
+	background-color: hsl(env(-opera-gx-accent-color-h), 80%, 42%) !important;
+}
+
+.ytp-spinner-circle {
+	border-color: env(-opera-gx-accent-color) env(-opera-gx-accent-color) transparent !important;
+}
+
+.ytp-spinner-left .ytp-spinner-circle {
+	border-right-color: transparent !important;
+	-webkit-animation: ytp-spinner-left-spin 1333ms cubic-bezier(.4,0,.2,1) infinite both !important;
+}
+
+.ytp-spinner-right .ytp-spinner-circle {
+	border-left-color: transparent !important;
+	-webkit-animation: ytp-right-spin 1333ms cubic-bezier(.4,0,.2,1) infinite both !important;
+}
+
+ytd-backstage-poll-renderer:not([is-image-poll]) tp-yt-paper-item.ytd-backstage-poll-renderer[selected] .choice-info.ytd-backstage-poll-renderer {
+	border: 1px solid env(-opera-gx-accent-color) !important;
+	color: env(-opera-gx-accent-color) !important;
+}
+
+iron-selector > yt-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT][selected], iron-selector > yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER][selected], .ytp-swatch-background-color, #progress.ytd-thumbnail-overlay-resume-playback-renderer, .ytp-menuitem[aria-checked=true] .ytp-menuitem-toggle-checkbox, ::-webkit-scrollbar-thumb, .ytp-sb-subscribe, a.ytp-sb-subscribe, .ytp-inline-preview-ui .ytp-subtitles-button[aria-pressed=true]:after, tp-yt-paper-toggle-button[checked]:not([disabled]) .toggle-button.tp-yt-paper-toggle-button, ytd-notification-renderer.unread #new.ytd-notification-renderer, .badge-style-type-featured.ytd-badge-supported-renderer, .ytp-ad-persistent-progress-bar, yt-tooltip-renderer, #iv-drawer > .iv-drawer-content[class]:hover::-webkit-scrollbar-thumb, .ytp-flyout-cta .ytp-flyout-cta-action-button.ytp-flyout-cta-action-button-rounded, .third-party-icon.ytd-gaming-account-link-setting-renderer, #sync-button-modern > .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled, yt-bubble-hint-renderer[style_=BUBBLE_HINT_STYLE_BLUE_TOOLTIP], #drop-icon-container.ytd-backstage-multi-image-select-renderer, .add-image-icon-button.ytd-backstage-image-poll-editor-renderer, .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled, .ytp-videowall-still-info-live, ::selection {
+	background-color: env(-opera-gx-accent-color) !important;
+}
+
+#sync-button-modern > .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled:hover {
+	background-color: hsl(env(-opera-gx-accent-color-h), env(-opera-gx-accent-color-s), 42%) !important;
+}
+
+.yt-spec-icon-badge-shape--type-notification .yt-spec-icon-badge-shape__badge, .ytp-flyout-cta .ytp-flyout-cta-action-button, .ytp-videowall-still-info-live, ::selection, yt-bubble-hint-renderer {
+	color: env(-opera-gx-background-color) !important;
+}
+
+.gsfs, yt-notification-action-renderer[ui-refresh] #text.yt-notification-action-renderer, yt-notification-action-renderer[ui-refresh] #sub-text.yt-notification-action-renderer, .iv-card h2, .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled, .ytp-flyout-cta .ytp-flyout-cta-headline-container, .html5-video-player a:hover, .dynamic-title-long.ytd-banner-promo-renderer, #subtitle > span[style*="color: rgb(0, 0, 0);"], .metadata-item.yt-unlimited-page-header-renderer > span[style*="color: rgb(0, 0, 0);"], .billing-info-item.yt-unlimited-page-header-renderer > span[style*="color: rgb(0, 0, 0);"], #more-offer-info-header > span[style*="color: rgb(0, 0, 0);"], .sbpqs_a {
+	color: #fff !important;
+}
+
+.yt-core-attributed-string--link-inherit-color:not([style*="color: rgb(255, 255, 255);"]):not([style*="color: rgb(19, 19, 19);"]), #ink.tp-yt-paper-checkbox[checked], #email.ytd-channel-about-metadata-renderer, #email-container.ytd-channel-about-metadata-renderer a.ytd-channel-about-metadata-renderer, .layer-1.tp-yt-paper-spinner, .layer-2.tp-yt-paper-spinner, .layer-3.tp-yt-paper-spinner, .layer-4.tp-yt-paper-spinner, .yt-spec-button-shape-next--call-to-action-inverse.yt-spec-button-shape-next--text, #merchant-name.ytd-vertical-product-card-renderer, yt-icon.ytd-vertical-product-card-renderer, .iv-card:hover .iv-card-content > .iv-card-primary-link, #sitelinks > span, .html5-video-player .ytp-panel-footer-content-link, #select-link.ytd-backstage-multi-image-select-renderer, .sbsb_i, ytd-merch-shelf-item-renderer:hover .product-item-merchant-text.ytd-merch-shelf-item-renderer, ytd-merch-shelf-item-renderer:hover .product-item-merchant.ytd-merch-shelf-item-renderer yt-icon.ytd-merch-shelf-item-renderer, a.ytp-ce-link, a.ytp-ce-link:hover, a.ytp-ce-link:visited, #legacy-link-list-container.ytd-channel-about-metadata-renderer a.yt-simple-endpoint.ytd-channel-about-metadata-renderer, .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--text, .yt-core-attributed-string__link--call-to-action-color {
+	color: env(-opera-gx-accent-color) !important;
+}
+
+.yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--text:hover, .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--outline:hover, .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--tonal {
+	background-color: hsl(env(-opera-gx-accent-color-h), env(-opera-gx-accent-color-s), 16%) !important;
+}
+
+.yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--tonal:hover {
+	background-color: hsl(env(-opera-gx-accent-color-h), env(-opera-gx-accent-color-s), 21%) !important;
+}
+
+.ytp-preview:not(.ytp-text-detail) .ytp-tooltip-text, .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--text:hover {
+	background: none !important;
+}
+
+html[dark][lang], ytd-menu-popup-renderer, ::-webkit-scrollbar, ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner, ytd-backstage-post-dialog-popup-renderer[darker-dark-theme][dialog][dialog][dialog], ytd-item-section-renderer[static-comments-header] #header.ytd-item-section-renderer, ytd-watch-flexy[theater]:not([fullscreen]) #player-theater-container.ytd-watch-flexy, ytd-offline-promo-renderer[dialog][dialog][dialog], ytd-thumbnail-overlay-toggle-button-renderer[use-expandable-tooltip][hovered] #label.ytd-thumbnail-overlay-toggle-button-renderer, ytd-backstage-post-dialog-popup-renderer[dialog][dialog][dialog], #voice-search-button.ytd-masthead, #microphone.ytd-voice-search-dialog-renderer[state=try-again] #microphone-circle.ytd-voice-search-dialog-renderer, ytd-multi-page-menu-renderer, ytd-simple-menu-header-renderer, ytd-watch-flexy:not([fullscreen]) #player-theater-container, ytd-rich-grid-watch:not([fullscreen]) #wide-player-container.ytd-rich-grid-watch, ytd-rich-grid-watch:not([fullscreen]) #player-container.ytd-rich-grid-watch, .iv-card, .iv-card-video-duration, ytd-promoted-sparkles-web-renderer[web-search-layout] #media-badge-search.ytd-promoted-sparkles-web-renderer, span.ytd-thumbnail-overlay-loading-preview-renderer, yt-unlimited-page-header-renderer, .picker.modal-dialog-bg, tp-yt-iron-overlay-backdrop, .b3-modal-dialog-quantum.b3-modal-dialog.modal-dialog-bg, .ytp-videowall-still-info-duration, .html5-video-player.ytp-autonav-endscreen-cancelled-state.ended-mode, .html5-video-player.ended-mode, .html5-video-player.ad-showing, .ytp-ce-expanding-overlay-background, ytd-watch-flexy[theater]:not([fullscreen]) #player-wide-container.ytd-watch-flexy, #player-container.ytd-miniplayer, html[dark] #home-container-skeleton, html[dark] #home-chips, html[dark] #guide-skeleton, .html5-video-player.ytp-large-width-mode:not(.ytp-fullscreen):not(.ytp-big-mode) {
+	background-color: env(-opera-gx-background-color) !important;
+}
+
+.ytp-popup, .iv-branding .branding-context-container-inner, .ytp-tooltip-text, .ytp-tooltip.ytp-preview, .ytp-tooltip.ytp-text-detail.ytp-preview.ytp-has-duration .ytp-tooltip-duration, .ytp-ad-skip-button:hover, .ytp-flyout-cta .ytp-flyout-cta-body {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.9) !important;
+}
+
+.ytp-videowall-still-listlabel {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.86) !important;
+}
+
+
+#time-status.ytd-thumbnail-overlay-time-status-renderer, .ytp-suggested-action-badge, .ytp-autonav-timestamp, .ytp-autonav-live-stamp, .ytp-autonav-upcoming-stamp, .ytp-overflow-panel, .ytp-playlist-menu, ytd-thumbnail-overlay-hover-text-renderer, .ytp-sfn, .ytp-offline-slate-bar, .ytp-ce-video-duration, #engagement-panel-scrim.ytd-watch-flexy, ytd-thumbnail-overlay-side-panel-renderer {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.8) !important;
+}
+
+.ytp-ce-playlist-count {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.75) !important;
+}
+
+.ytp-ad-skip-button, .iv-card-playlist .iv-card-image-overlay {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.7) !important;
+}
+
+.ytp-doubletap-static-circle, .ytp-bezel, .ytp-remote-display-status, #media-hover-overlay.ytd-promoted-sparkles-web-renderer, .yt-spec-button-shape-next--overlay-dark.yt-spec-button-shape-next--tonal {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.6) !important;
+}
+
+.ytp-bezel-text, #scrim.tp-yt-app-drawer {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.5) !important;
+	border-radius: 8px !important;
+}
+
+.ytp-ad-preview-container, .ytp-ad-message-container {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.4) !important;
+}
+
+#primary-links.ytd-c4-tabbed-header-renderer, #secondary-links.ytd-c4-tabbed-header-renderer {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.3) !important;
+}
+
+.ytp-multicam-menu, .iv-drawer {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.2) !important;
+}
+
+#sort-menu > yt-sort-filter-sub-menu-renderer > yt-dropdown-menu > tp-yt-paper-menu-button.yt-dropdown-menu {
+	color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.5) !important;
+}
+
+.yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--tonal {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.1) !important;
+}
+
+/* dark */
+
+.sbsb_a, .sbfl_b, ytd-simple-menu-header-renderer, ytd-multi-page-menu-renderer, #contentWrapper ::-webkit-scrollbar-track, #header.ytd-engagement-panel-title-header-renderer, #content.ytd-engagement-panel-section-list-renderer ::-webkit-scrollbar-track, ytd-item-section-renderer[static-comments-header] #header.ytd-item-section-renderer, .watch-while-engagement-panel.ytd-reel-video-renderer, tp-yt-paper-listbox:not(#poll-votes), ytd-transcript-segment-list-renderer, ytd-transcript-segment-list-renderer ::-webkit-scrollbar-track, ytd-transcript-search-box-renderer, .input-container.ytd-transcript-search-box-renderer, ytd-transcript-search-panel-renderer > #header, ytd-transcript-footer-renderer, #description.ytd-watch-metadata, .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal, yt-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT]:not([selected]):hover, yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER]:not([selected]):hover, yt-chip-cloud-chip-renderer[chip-style=STYLE_REFRESH_TO_NOVEL_CHIP]:not([selected]):hover, #inner-background.ytd-thumbnail-overlay-endorsement-renderer, .yt-spec-touch-feedback-shape--touch-response .yt-spec-touch-feedback-shape__fill, .fill.yt-interaction, ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-searchable-transcript"], #container.yt-clip-creation-renderer, #footer.yt-clip-creation-renderer, ytd-network-status-banner[current-state=OFFLINE], .ytp-offline-slate-button, ytd-playlist-video-renderer:hover:not(.dragging), yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER]:not([selected]):focus, .playlist-items.ytd-playlist-panel-renderer, .header.ytd-playlist-panel-renderer, ytd-playlist-panel-renderer ::-webkit-scrollbar, ytd-playlist-panel-renderer ::-webkit-scrollbar-track, #contents.ytd-macro-markers-list-renderer, ytd-connect-gpg-dialog-renderer[dialog][dialog][dialog], ytd-gaming-account-link-setting-renderer[dialog][dialog][dialog], ytd-rich-metadata-renderer, ytd-engagement-panel-section-list-renderer[dialog] #content.ytd-engagement-panel-section-list-renderer, ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"], .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled:hover, .navigation-button.ytd-shorts ytd-button-renderer.ytd-shorts, ytd-section-list-renderer[panel-target-id="engagement-panel-comments-section"], .ytp-autonav-endscreen-upnext-cancel-button, ytd-pdg-buy-flow-renderer[dialog][dialog][dialog], yt-confirm-dialog-renderer[dialog][dialog][dialog], yt-mealbar-promo-renderer, #action-companion-click-target > .ytd-action-companion-ad-renderer, tp-yt-paper-dialog, #icon-container.ytd-post-filter-zero-state-renderer, .ytp-sb-unsubscribe, ytd-form-popup-renderer[dialog][dialog][dialog], .expand-collapse-button.ytd-rich-shelf-renderer, .progress-bar.ytd-backstage-poll-renderer, ytd-masthead.dark .masthead-skeleton-icon, ytd-enforcement-message-view-model {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 11%) !important;
+}
+
+.tp-yt-paper-tooltip[style-target=tooltip], ytd-watch-metadata[description-collapsed]:not([skinny-mode]) #description.ytd-watch-metadata:hover, .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal:hover, yt-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT], yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER], yt-chip-cloud-chip-renderer[chip-style=STYLE_REFRESH_TO_NOVEL_CHIP], ytd-guide-entry-renderer:not([active]) > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:hover, ytd-guide-entry-renderer:not([active]) > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:focus, #items.yt-multi-page-menu-section-renderer > *.yt-multi-page-menu-section-renderer:not([compact-link-style=compact-link-style-type-disclaimer]).yt-multi-page-menu-section-renderer:not([component-style=RENDER_STYLE_SIMPLE_HEADER]).yt-multi-page-menu-section-renderer:hover, yt-icon-button.ytd-masthead:hover, .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--text:hover, ytd-notification-topbar-button-renderer.ytd-masthead:hover, ytd-macro-markers-list-item-renderer[modern][layout=MACRO_MARKERS_LIST_ITEM_RENDERER_LAYOUT_VERTICAL]:hover:not([carousel-type=MACRO_MARKERS_LIST_ITEM_RENDERER_CAROUSEL_TYPE_TEXT_ONLY]), ytd-guide-entry-renderer[active]:not(:hover), tp-yt-paper-item:focus:before, .tp-yt-paper-item.tp-yt-paper-item:focus:before, .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--outline:hover, ytd-author-comment-badge-renderer[creator], yt-notification-action-renderer[darker-dark-theme] tp-yt-paper-toast.yt-notification-action-renderer, .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--tonal:hover, ytd-mini-guide-entry-renderer:hover, ytd-mini-guide-entry-renderer:focus, .badge-style-type-simple.ytd-badge-supported-renderer, .ytd-banner-promo-renderer-background.ytd-banner-promo-renderer, #emojis.ytd-commentbox, #emojis ::-webkit-scrollbar, #emojis ::-webkit-scrollbar-track, ytd-playlist-panel-video-renderer[watch-color-update][can-reorder]:hover.dragging, ytd-playlist-panel-video-renderer[watch-color-update][can-reorder].dragging, ytd-playlist-panel-video-renderer[watch-color-update]:hover:not(.dragging), ytd-transcript-segment-renderer.active .segment.ytd-transcript-segment-renderer, .segment.ytd-transcript-segment-renderer:hover, .segment.ytd-transcript-segment-renderer:focus, .segment.ytd-transcript-segment-renderer:active, ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar]:hover, ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar][active]:not(:hover), span[style*="background-color: rgba(255,255,255,0.102)"], ytd-rich-metadata-renderer:hover, .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled, ytd-macro-markers-list-item-renderer:hover, ytd-macro-markers-list-item-renderer[active], .ytp-autonav-endscreen-upnext-play-button, .ytp-autonav-endscreen-upnext-cancel-button:hover, tp-yt-paper-listbox.yt-dropdown-menu .iron-selected.yt-dropdown-menu, tp-yt-paper-listbox.yt-dropdown-menu tp-yt-paper-item.yt-dropdown-menu:hover, .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--focused, #bar.yt-copy-link-renderer, .expand-collapse-button.ytd-rich-shelf-renderer:hover, .skeleton-bg-color.ytd-ghost-grid-renderer, ytd-thumbnail.ytd-rich-grid-media:before, ytd-playlist-thumbnail.ytd-rich-grid-media:before, #avatar.ytd-rich-grid-media, .badge-style-type-ypc.ytd-badge-supported-renderer, ytd-merch-shelf-item-renderer[item-style=link-item] .product-item.ytd-merch-shelf-item-renderer, ytd-merch-shelf-item-renderer[item-style=cta-link-item] .product-item.ytd-merch-shelf-item-renderer, html[dark] #home-page-skeleton .skeleton-bg-color, #avatar-link > #avatar.ytd-rich-grid-media {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 16%) !important;
+}
+
+.sbsb_d, ytd-menu-service-item-renderer[is-selected], tp-yt-paper-item.ytd-menu-service-item-renderer:hover, tp-yt-paper-item.ytd-menu-navigation-item-renderer:hover, .offer-overview-item.selected.ytd-sponsorships-offer-renderer, tp-yt-paper-item.ytd-menu-service-item-download-renderer:hover, #title.yt-emoji-picker-category-renderer, ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar][active], ytd-guide-entry-renderer[active]:hover, ytd-guide-entry-renderer[active] > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:hover, span[style*="background-color: rgba(255,255,255,0.102)"]:hover, #title.yt-emoji-picker-upsell-category-renderer, .ytp-autonav-endscreen-upnext-play-button:hover, tp-yt-paper-listbox.yt-dropdown-menu .iron-selected.yt-dropdown-menu:hover > tp-yt-paper-item, #search-panel.yt-emoji-picker-renderer, ytd-merch-shelf-item-renderer[item-style=link-item] .product-item.ytd-merch-shelf-item-renderer:hover, ytd-merch-shelf-item-renderer[item-style=cta-link-item] .product-item.ytd-merch-shelf-item-renderer:hover {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 21%) !important;
+}
+
+ytd-menu-service-item-renderer[is-selected] tp-yt-paper-item.ytd-menu-service-item-renderer:hover, #search-panel.yt-emoji-picker-renderer {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 28%) !important;
+}
+
+/* end */
+
+/* light */
+
+/*:not([dark]) .sbsb_a, :not([dark]) .sbfl_b, :not([dark]) ytd-simple-menu-header-renderer, :not([dark]) ytd-multi-page-menu-renderer, :not([dark]) #contentWrapper ::-webkit-scrollbar-track, :not([dark]) #header.ytd-engagement-panel-title-header-renderer, :not([dark]) #content.ytd-engagement-panel-section-list-renderer ::-webkit-scrollbar-track, :not([dark]) ytd-item-section-renderer[static-comments-header] #header.ytd-item-section-renderer, :not([dark]) .watch-while-engagement-panel.ytd-reel-video-renderer, :not([dark]) tp-yt-paper-listbox:not(#poll-votes), :not([dark]) ytd-transcript-segment-list-renderer, :not([dark]) ytd-transcript-segment-list-renderer ::-webkit-scrollbar-track, :not([dark]) ytd-transcript-search-box-renderer, :not([dark]) .input-container.ytd-transcript-search-box-renderer, :not([dark]) ytd-transcript-search-panel-renderer > #header, :not([dark]) ytd-transcript-footer-renderer, :not([dark]) #description.ytd-watch-metadata, :not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal, :not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT]:not([selected]):hover, :not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER]:not([selected]):hover, :not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_REFRESH_TO_NOVEL_CHIP]:not([selected]):hover, :not([dark]) #inner-background.ytd-thumbnail-overlay-endorsement-renderer, :not([dark]) .yt-spec-touch-feedback-shape--touch-response .yt-spec-touch-feedback-shape__fill, :not([dark]) .fill.yt-interaction, :not([dark]) ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-searchable-transcript"], :not([dark]) #container.yt-clip-creation-renderer, :not([dark]) #footer.yt-clip-creation-renderer, :not([dark]) ytd-network-status-banner[current-state=OFFLINE], :not([dark]) .ytp-offline-slate-button, :not([dark]) ytd-playlist-video-renderer:hover:not(.dragging), :not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER]:not([selected]):focus, :not([dark]) .playlist-items.ytd-playlist-panel-renderer, :not([dark]) .header.ytd-playlist-panel-renderer, :not([dark]) ytd-playlist-panel-renderer ::-webkit-scrollbar, :not([dark]) ytd-playlist-panel-renderer ::-webkit-scrollbar-track, :not([dark]) #contents.ytd-macro-markers-list-renderer, :not([dark]) ytd-connect-gpg-dialog-renderer[dialog][dialog][dialog], :not([dark]) ytd-gaming-account-link-setting-renderer[dialog][dialog][dialog], :not([dark]) ytd-rich-metadata-renderer, :not([dark]) ytd-engagement-panel-section-list-renderer[dialog] #content.ytd-engagement-panel-section-list-renderer, :not([dark]) ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"], :not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled:hover, :not([dark]) .navigation-button.ytd-shorts ytd-button-renderer.ytd-shorts, :not([dark]) ytd-section-list-renderer[panel-target-id="engagement-panel-comments-section"], :not([dark]) .ytp-autonav-endscreen-upnext-cancel-button, :not([dark]) ytd-pdg-buy-flow-renderer[dialog][dialog][dialog], :not([dark]) yt-confirm-dialog-renderer[dialog][dialog][dialog], :not([dark]) yt-mealbar-promo-renderer, :not([dark]) #action-companion-click-target > .ytd-action-companion-ad-renderer, :not([dark]) tp-yt-paper-dialog, :not([dark]) #icon-container.ytd-post-filter-zero-state-renderer, :not([dark]) .ytp-sb-unsubscribe, :not([dark]) ytd-form-popup-renderer[dialog][dialog][dialog], :not([dark]) .expand-collapse-button.ytd-rich-shelf-renderer, :not([dark]) .progress-bar.ytd-backstage-poll-renderer {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 91%) !important;
+}
+
+:not([dark]) .tp-yt-paper-tooltip[style-target=tooltip], :not([dark]) ytd-watch-metadata[description-collapsed]:not([skinny-mode]) #description.ytd-watch-metadata:hover, :not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal:hover, :not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT], :not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER], :not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_REFRESH_TO_NOVEL_CHIP], :not([dark]) ytd-guide-entry-renderer:not([active]) > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:hover, :not([dark]) ytd-guide-entry-renderer:not([active]) > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:focus, :not([dark]) #items.yt-multi-page-menu-section-renderer > *.yt-multi-page-menu-section-renderer:not([compact-link-style=compact-link-style-type-disclaimer]).yt-multi-page-menu-section-renderer:not([component-style=RENDER_STYLE_SIMPLE_HEADER]).yt-multi-page-menu-section-renderer:hover, :not([dark]) yt-icon-button.ytd-masthead:hover, :not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--text:hover, :not([dark]) ytd-notification-topbar-button-renderer.ytd-masthead:hover, :not([dark]) ytd-macro-markers-list-item-renderer[modern][layout=MACRO_MARKERS_LIST_ITEM_RENDERER_LAYOUT_VERTICAL]:hover:not([carousel-type=MACRO_MARKERS_LIST_ITEM_RENDERER_CAROUSEL_TYPE_TEXT_ONLY]), :not([dark]) ytd-guide-entry-renderer[active]:not(:hover), :not([dark]) tp-yt-paper-item:focus:before, :not([dark]) .tp-yt-paper-item.tp-yt-paper-item:focus:before, :not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--outline:hover, :not([dark]) ytd-author-comment-badge-renderer[creator], :not([dark]) yt-notification-action-renderer[darker-dark-theme] tp-yt-paper-toast.yt-notification-action-renderer, :not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--tonal:hover, :not([dark]) ytd-mini-guide-entry-renderer:hover, :not([dark]) ytd-mini-guide-entry-renderer:focus, :not([dark]) .badge-style-type-simple.ytd-badge-supported-renderer, :not([dark]) .ytd-banner-promo-renderer-background.ytd-banner-promo-renderer, :not([dark]) #emojis.ytd-commentbox, :not([dark]) #emojis ::-webkit-scrollbar, :not([dark]) #emojis ::-webkit-scrollbar-track, :not([dark]) ytd-playlist-panel-video-renderer[watch-color-update][can-reorder]:hover.dragging, :not([dark]) ytd-playlist-panel-video-renderer[watch-color-update][can-reorder].dragging, :not([dark]) ytd-playlist-panel-video-renderer[watch-color-update]:hover:not(.dragging), :not([dark]) ytd-transcript-segment-renderer.active .segment.ytd-transcript-segment-renderer, :not([dark]) .segment.ytd-transcript-segment-renderer:hover, :not([dark]) .segment.ytd-transcript-segment-renderer:focus, :not([dark]) .segment.ytd-transcript-segment-renderer:active, :not([dark]) ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar]:hover, :not([dark]) ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar][active]:not(:hover), :not([dark]) span[style*="background-color: rgba(255,255,255,0.102)"], :not([dark]) ytd-rich-metadata-renderer:hover, :not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled, :not([dark]) ytd-macro-markers-list-item-renderer:hover, :not([dark]) ytd-macro-markers-list-item-renderer[active], :not([dark]) .ytp-autonav-endscreen-upnext-play-button, :not([dark]) .ytp-autonav-endscreen-upnext-cancel-button:hover, :not([dark]) tp-yt-paper-listbox.yt-dropdown-menu .iron-selected.yt-dropdown-menu, :not([dark]) tp-yt-paper-listbox.yt-dropdown-menu tp-yt-paper-item.yt-dropdown-menu:hover, :not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--focused, :not([dark]) #bar.yt-copy-link-renderer, :not([dark]) .expand-collapse-button.ytd-rich-shelf-renderer:hover, :not([dark]) .skeleton-bg-color.ytd-ghost-grid-renderer, :not([dark]) ytd-thumbnail.ytd-rich-grid-media:before, :not([dark]) ytd-playlist-thumbnail.ytd-rich-grid-media:before, :not([dark]) #avatar.ytd-rich-grid-media, :not([dark]) .badge-style-type-ypc.ytd-badge-supported-renderer, :not([dark]) ytd-merch-shelf-item-renderer[item-style=link-item] .product-item.ytd-merch-shelf-item-renderer, :not([dark]) ytd-merch-shelf-item-renderer[item-style=cta-link-item] .product-item.ytd-merch-shelf-item-renderer {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 86%) !important;
+}
+
+:not([dark]) .sbsb_d, :not([dark]) ytd-menu-service-item-renderer[is-selected], :not([dark]) tp-yt-paper-item.ytd-menu-service-item-renderer:hover, :not([dark]) tp-yt-paper-item.ytd-menu-navigation-item-renderer:hover, :not([dark]) .offer-overview-item.selected.ytd-sponsorships-offer-renderer, :not([dark]) tp-yt-paper-item.ytd-menu-service-item-download-renderer:hover, :not([dark]) #title.yt-emoji-picker-category-renderer, :not([dark]) ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar][active], :not([dark]) ytd-guide-entry-renderer[active]:hover, :not([dark]) ytd-guide-entry-renderer[active] > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:hover, :not([dark]) span[style*="background-color: rgba(255,255,255,0.102)"]:hover, :not([dark]) #title.yt-emoji-picker-upsell-category-renderer, :not([dark]) .ytp-autonav-endscreen-upnext-play-button:hover, :not([dark]) tp-yt-paper-listbox.yt-dropdown-menu .iron-selected.yt-dropdown-menu:hover > tp-yt-paper-item, :not([dark]) #search-panel.yt-emoji-picker-renderer, :not([dark]) ytd-merch-shelf-item-renderer[item-style=link-item] .product-item.ytd-merch-shelf-item-renderer:hover, :not([dark]) ytd-merch-shelf-item-renderer[item-style=cta-link-item] .product-item.ytd-merch-shelf-item-renderer:hover {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 81%) !important;
+}
+
+:not([dark]) ytd-menu-service-item-renderer[is-selected] tp-yt-paper-item.ytd-menu-service-item-renderer:hover, :not([dark]) #search-panel.yt-emoji-picker-renderer {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 76%) !important;
+}*/
+
+/* end */
+
+paper-ripple.tp-yt-paper-button {
+	color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 16%) !important;
+}
+
+div[class="webgl"] > canvas, .iv-drawer {
+	border-radius: 16px;
+}
+
+.ytp-exp-ppp-update .ytp-paid-content-overlay-link {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.6) !important;
+	border-left: 4px solid env(-opera-gx-accent-color) !important;
+}
+
+.yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled:hover {
+	background-color: hsl(env(-opera-gx-accent-color-h), env(-opera-gx-accent-color-s), 42%) !important;
+}
+
+#time.ytd-macro-markers-list-item-renderer, ytd-macro-markers-list-item-renderer:hover #time.ytd-macro-markers-list-item-renderer, ytd-macro-markers-list-item-renderer[active] #time.ytd-macro-markers-list-item-renderer {
+	color: env(-opera-gx-accent-color) !important;
+	background-color: hsl(env(-opera-gx-accent-color-h), 80%, 14%) !important;
+}
+
+ytd-horizontal-card-list-renderer[modern-chapters][card-list-style=HORIZONTAL_CARD_LIST_STYLE_TYPE_ENGAGEMENT_PANEL_SECTION] #items.ytd-horizontal-card-list-renderer:before {
+	background-color: hsl(env(-opera-gx-accent-color-h), 56%, 14%) !important;
+}
+
+#checkbox.checked.tp-yt-paper-checkbox {
+	background-color: env(-opera-gx-accent-color) !important;
+	border-color: env(-opera-gx-accent-color) !important;
+}
+
+ytd-thumbnail-overlay-time-status-renderer[overlay-style=LIVE] {
+	background: env(-opera-gx-accent-color) !important;
+	color: env(-opera-gx-background-color) !important;
+}
+
+.badge-style-type-live-now-alternate.ytd-badge-supported-renderer, .badge-style-type-live-now-alternate.ytd-badge-supported-renderer yt-icon.ytd-badge-supported-renderer {
+	background: env(-opera-gx-accent-color) !important;
+	color: env(-opera-gx-background-color) !important;
+}
+
+.ytp-settings-button.ytp-hd-quality-badge:after, .ytp-settings-button.ytp-4k-quality-badge:after, .ytp-chrome-controls .ytp-button[aria-pressed]:after, #onRadio.tp-yt-paper-radio-button, #microphone-circle.ytd-voice-search-dialog-renderer, #microphone.ytd-voice-search-dialog-renderer:not([state=try-again]) #microphone-levels.ytd-voice-search-dialog-renderer, #newness-dot.ytd-guide-entry-renderer, .progress-bar-played.ytd-progress-bar-line, .yt-spec-icon-badge-shape--type-notification .yt-spec-icon-badge-shape__badge {
+	background-color: env(-opera-gx-accent-color) !important;
+}
+
+.ytp-sb-subscribe, a.ytp-sb-subscribe, button[aria-pressed="true"]:not([class*="--overlay"]):not([class*="--text"]) > div.yt-spec-button-shape-next__icon > yt-icon > svg > g > path {
+	color: env(-opera-gx-background-color) !important;
+}
+
+ytd-author-comment-badge-renderer:not([creator]) > yt-icon > yt-icon-shape > icon-shape > div > svg > path {
+	fill: #fff !important;
+}
+
+.ytp-cued-thumbnail-overlay:hover .ytp-large-play-button-bg, #hearted > svg > g > path {
+	fill: env(-opera-gx-accent-color) !important;
+}
+
+.ytp-large-play-button-bg {
+	fill: env(-opera-gx-background-color) !important;
+}
+
+#hearted-border > svg > g > path:not([fill="none"]) {
+	fill: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 28%) !important;
+}
+
+path[d='M 45,24 27,14 27,34'] {
+	transition: fill 0.1s !important;
+}
+.ytp-cued-thumbnail-overlay:hover path[d='M 45,24 27,14 27,34'] {
+	fill: env(-opera-gx-background-color) !important;
+}
+
+tp-yt-paper-radio-button[checked] #offRadio.tp-yt-paper-radio-button {
+	border-color: env(-opera-gx-accent-color) !important;
+}
+
+#microphone-pulse.ytd-voice-search-dialog-renderer {
+	border: 1px solid hsl(env(-opera-gx-accent-color-h), 80%, 14%) !important;
+}
+
+path[fill='red'], path[fill='#FF0000'], path[fill='#F00'], circle[fill='#FF0000'] {
+	fill: env(-opera-gx-accent-color) !important;
+}
+
+yt-icon > svg > g > g > path[fill='white'], yt-icon > yt-icon-shape > icon-shape > div > svg > svg > g > path[fill='white'], polygon[fill='#fff'], path[fill='#FAFAFA'], yt-icon > svg > g > path[fill='#fff'], path[fill='#FFF'], polygon[fill='#FFFFFF'], path[fill='#FFFFFF'], div[class="ytp-webgl-spherical-control"] > svg > circle, div[class="ytp-webgl-spherical-control ytp-dragging"] > svg > circle, a[title="YouTube Studio"] > tp-yt-paper-item > yt-icon > yt-icon-shape > icon-shape > div > svg > path[fill="#fff"] {
+	fill: env(-opera-gx-background-color) !important;
+}
+
+#link-list-container.ytd-channel-about-metadata-renderer a.yt-simple-endpoint.ytd-channel-about-metadata-renderer, .guide-entry-badge.ytd-guide-entry-renderer {
+	color: env(-opera-gx-accent-color) !important;
+}
+
+.video-stream, .html5-video-player {
+	transition: border-radius 0.5s ease !important;
+}
+
+.ytp-gradient-bottom {
+	transition: border-radius 0.5s ease, opacity .25s cubic-bezier(0,0,.2,1) !important;
+}
+
+.iv-drawer-content[class]::-webkit-scrollbar-thumb {
+	transition: background-color 2s ease;
+}
+
+#sync-button-modern > .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled {
+	transition: background-color 0.5s ease;
+}
+
+ytd-watch-flexy:not([fullscreen]) .video-stream, ytd-watch-flexy:not([theater]):not([fullscreen]) .ytp-gradient-bottom, ytd-rich-grid-watch:not([theater-mode]):not([fullscreen]) .ytp-gradient-bottom, ytd-rich-grid-watch:not([fullscreen]) #wide-player-container.ytd-rich-grid-watch, ytd-rich-grid-watch:not([fullscreen]) #player-container.ytd-rich-grid-watch, ytd-rich-grid-watch:not([fullscreen]) .html5-video-player .video-stream, ytd-modal-with-title-and-button-renderer[modal], .ytp-popup, ytd-voice-search-dialog-renderer[dialog], tp-yt-paper-dialog, ytd-watch-flexy:not([theater]):not([fullscreen]) .html5-video-player, .ytp-sfn, .ytp-offline-slate-button, #emojis.ytd-commentbox {
+	border-radius: 16px !important;
+}
+
+.ytp-ce-video-duration, ytd-promoted-sparkles-web-renderer[web-search-layout] #media-badge-search.ytd-promoted-sparkles-web-renderer, span.ytd-thumbnail-overlay-loading-preview-renderer, #title.yt-emoji-picker-upsell-category-renderer, #title.yt-emoji-picker-category-renderer {
+	border-radius: 8px !important;
+}
+
+.ytp-tooltip.ytp-text-detail.ytp-preview.ytp-has-duration .ytp-tooltip-duration, .ytp-autonav-timestamp, .ytp-autonav-live-stamp, .ytp-autonav-upcoming-stamp, #time.ytd-macro-markers-list-item-renderer {
+	border-radius: 4px !important;
+}
+
+.iv-card-video-duration {
+	border-radius: 4px;
+}
+
+.ytp-probably-keyboard-focus .ytp-progress-bar:focus {
+	border-radius: 2px;
+}
+
+ytd-notification-renderer, .ytp-probably-keyboard-focus .ytp-button:focus, .ytp-probably-keyboard-focus .ytp-volume-panel:focus {
+	border-radius: 16px;
+}
+
+ytd-thumbnail-overlay-toggle-button-renderer, .ytp-inline-preview-scrim + .ytp-inline-preview-controls {
+	background-color: rgba(env(-opera-gx-background-color-r),env(-opera-gx-background-color-g),env(-opera-gx-background-color-b),.8) !important;
+}
+
+ytd-video-preview:not([hide-volume-controls]) #inline-preview-player.ytp-show-inline-preview-audio-controls .ytp-inline-preview-controls, #primary-links.ytd-c4-tabbed-header-renderer, #secondary-links.ytd-c4-tabbed-header-renderer, ::-webkit-scrollbar-thumb, #items.ytd-merch-shelf-renderer ytd-merch-shelf-item-renderer.ytd-merch-shelf-renderer {
+	border-radius: 8px;
+}
+
+#avatar-btn.ytd-topbar-menu-button-renderer:focus yt-img-shadow.ytd-topbar-menu-button-renderer {
+	box-shadow: 0 0 0 1px var(--ytd-avatar-outline-color,env(-opera-gx-accent-color)) !important;
+}
+
+.ytp-probably-keyboard-focus .ytp-button:focus, .ytp-probably-keyboard-focus .ytp-volume-panel:focus {
+	-webkit-box-shadow: inset 0 0 0 2px rgba(env(-opera-gx-accent-color-r),env(-opera-gx-accent-color-g),env(-opera-gx-accent-color-b),.8) !important;
+	box-shadow: inset 0 0 0 2px rgba(env(-opera-gx-accent-color-r),env(-opera-gx-accent-color-g),env(-opera-gx-accent-color-b),.8) !important;
+}
+
+.ytp-probably-keyboard-focus .ytp-progress-bar:focus {
+	-webkit-box-shadow: 0 0 0 2px rgba(env(-opera-gx-accent-color-r),env(-opera-gx-accent-color-g),env(-opera-gx-accent-color-b),.8) !important;
+	box-shadow: 0 0 0 2px rgba(env(-opera-gx-accent-color-r),env(-opera-gx-accent-color-g),env(-opera-gx-accent-color-b),.8) !important;
+}
+
+#progress.yt-page-navigation-progress {
+	background-color: var(--yt-page-navigation-progress-color,env(-opera-gx-accent-color)) !important;
+}
+
+.sbqs_c:before, .sbpqs_a:before {
+	filter: invert(0) !important;
+}
+
+.sbdd_b {
+	border: 1px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 28%) !important;
+}
+
+.yt-spec-button-shape-next--mono.yt-spec-button-shape-next--outline:hover {
+	border-color: transparent;
+}
+
+.selection-bar.tp-yt-paper-tabs {
+	border-bottom: 2px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 28%) !important;
+}
+
+tp-yt-paper-tab.ytd-c4-tabbed-header-renderer {
+	--paper-tab-ink: rgba(env(-opera-gx-accent-color-r),env(-opera-gx-accent-color-g),env(-opera-gx-accent-color-b),.3) !important;
+	border-top-left-radius: 16px !important;
+	border-top-right-radius: 16px !important;
+}
+
+.ytp-ad-preview-container, .ytp-ad-skip-button {
+	border-top-left-radius: 16px;
+	border-bottom-left-radius: 16px;
+}
+
+.ytp-contextmenu .ytp-menuitem[aria-checked=true] .ytp-menuitem-toggle-checkbox {
+	background: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAyNCAyNCIgdmVyc2lvbj0iMS4xIj48cGF0aCBkPSJNOSAxNi4yTDQuOCAxMmwtMS40IDEuNEw5IDE5IDIxIDdsLTEuNC0xLjRMOSAxNi4yeiIgZmlsbD0iI2ZmZiIgLz48L3N2Zz4=) !important;
+}
+
+yt-tooltip-renderer[position-type*=OPEN_POPUP_POSITION]::before, yt-bubble-hint-renderer[style_=BUBBLE_HINT_STYLE_BLUE_TOOLTIP]::before {
+	border-color: transparent transparent env(-opera-gx-accent-color) transparent !important;
+}
+
+.html5-video-player:not(.ytp-touch-mode) ::-webkit-scrollbar-thumb {
+	border: none !important;
+}
+
+.iv-drawer-content::-webkit-scrollbar-track, .ytp-autohide .iv-drawer-content::-webkit-scrollbar-thumb, .iv-drawer-content::-webkit-scrollbar-track, .html5-video-player:not(.ytp-touch-mode)::-webkit-scrollbar, .iv-drawer-content::-webkit-scrollbar, #iv-drawer > .iv-drawer-content[class]:not(:hover)::-webkit-scrollbar-thumb, #guide-inner-content.ytd-app:not(:hover)::-webkit-scrollbar-thumb, .menu-container.ytd-multi-page-menu-renderer:not(:hover)::-webkit-scrollbar-thumb {
+	background-color: transparent !important;
+}
+
+a[style*="color: rgb(6, 95, 212)"], a[style*="border-color: rgb(6, 95, 212)"] {
+	color: env(-opera-gx-accent-color) !important;
+	border-color: env(-opera-gx-accent-color) !important;
+}
+
+.ytd-banner-promo-renderer-inline-image.ytd-banner-promo-renderer {
+	display: none !important;
+}
+
+yt-unlimited-page-header-renderer {
+	background-image: none !important;
+}
+
+ytd-macro-markers-list-item-renderer[modern][layout=MACRO_MARKERS_LIST_ITEM_RENDERER_LAYOUT_VERTICAL]:not([carousel-type=MACRO_MARKERS_LIST_ITEM_RENDERER_CAROUSEL_TYPE_TEXT_ONLY])[active] #thumbnail.ytd-macro-markers-list-item-renderer {
+	border: 2px solid env(-opera-gx-accent-color) !important;
+}
+
+ytd-pdg-color-slider-renderer[is-dark-theme] tp-yt-paper-slider.ytd-pdg-color-slider-renderer {
+	--paper-slider-container-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 16%) !important;
+	--paper-slider-markers-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 21%) !important;
+	--paper-slider-knob-start-border-style: 7px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 21%) !important;
+	--paper-slider-knob-border-style: 7px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 21%) !important;
+}
+
+.arrow.ytd-merch-shelf-renderer {
+	box-shadow: 0 4px 4px rgba(env(-opera-gx-accent-color-r),env(-opera-gx-accent-color-g),env(-opera-gx-accent-color-b),.2),0 0 8px rgba(env(-opera-gx-accent-color-r),env(-opera-gx-accent-color-g),env(-opera-gx-accent-color-b),.2) !important;
+}
+
+.expand-collapse-button.ytd-rich-shelf-renderer {
+	border: 4px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 11%) !important;
+	border-radius: 16px;
+}
+
+ytd-rich-shelf-renderer {
+	border-top: 4px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 11%) !important;
+}
+
+.unfocused-line.tp-yt-paper-input-container, #placeholder-area.ytd-comment-simplebox-renderer {
+	border-bottom: 1px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 16%) !important;
+}
+
+.focused-line.tp-yt-paper-input-container {
+	border-bottom: 2px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 21%) !important;
+}
+
+ytd-post-renderer[uses-compact-lockup], ytd-backstage-post-thread-renderer {
+	border: 1px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 21%) !important;
+}
+
+ytd-backstage-poll-renderer[is-image-poll] :not(tp-yt-paper-item.ytd-backstage-poll-renderer[selected]).vote-choice.ytd-backstage-poll-renderer {
+	border: 2px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 21%) !important;
+}
+
+ytd-section-list-renderer:not([hide-bottom-separator]):not([page-subtype=history]):not([page-subtype=memberships-and-purchases]):not([page-subtype=ypc-offers]) #contents.ytd-section-list-renderer > *.ytd-section-list-renderer:not(:last-child):not(ytd-page-introduction-renderer):not([item-dismissed]):not([has-destination-shelf-renderer]):not(ytd-minor-moment-header-renderer):not([has-section-group-view-model]) {
+	border-bottom: none !important;
+}
+
+/*
+	new homepage video layout
+*/
+
+/*ytd-rich-item-renderer.style-scope.ytd-rich-grid-row {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 11%) !important;
+	border: 10px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 11%) !important;
+	border-radius: 16px;
+}*/
+
+/* ligth start */
+html:not([dark]) .sbsb_a, html:not([dark]) .sbfl_b, html:not([dark]) ytd-simple-menu-header-renderer, html:not([dark]) ytd-multi-page-menu-renderer, html:not([dark]) #contentWrapper ::-webkit-scrollbar-track, html:not([dark]) #header.ytd-engagement-panel-title-header-renderer, html:not([dark]) #content.ytd-engagement-panel-section-list-renderer ::-webkit-scrollbar-track, html:not([dark]) ytd-item-section-renderer[static-comments-header] #header.ytd-item-section-renderer, html:not([dark]) .watch-while-engagement-panel.ytd-reel-video-renderer, html:not([dark]) tp-yt-paper-listbox:not(#poll-votes), html:not([dark]) ytd-transcript-segment-list-renderer, html:not([dark]) ytd-transcript-segment-list-renderer ::-webkit-scrollbar-track, html:not([dark]) ytd-transcript-search-box-renderer, html:not([dark]) .input-container.ytd-transcript-search-box-renderer, html:not([dark]) ytd-transcript-search-panel-renderer > #header, html:not([dark]) ytd-transcript-footer-renderer, html:not([dark]) #description.ytd-watch-metadata, html:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal, html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT]:not([selected]):hover, html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER]:not([selected]):hover, html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_REFRESH_TO_NOVEL_CHIP]:not([selected]):hover, html:not([dark]) #inner-background.ytd-thumbnail-overlay-endorsement-renderer, html:not([dark]) .yt-spec-touch-feedback-shape--touch-response .yt-spec-touch-feedback-shape__fill, html:not([dark]) .fill.yt-interaction, html:not([dark]) ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-searchable-transcript"], html:not([dark]) #container.yt-clip-creation-renderer, html:not([dark]) #footer.yt-clip-creation-renderer, html:not([dark]) ytd-network-status-banner[current-state=OFFLINE], html:not([dark]) .ytp-offline-slate-button, html:not([dark]) ytd-playlist-video-renderer:hover:not(.dragging), html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER]:not([selected]):focus, html:not([dark]) .playlist-items.ytd-playlist-panel-renderer, html:not([dark]) .header.ytd-playlist-panel-renderer, html:not([dark]) ytd-playlist-panel-renderer ::-webkit-scrollbar, html:not([dark]) ytd-playlist-panel-renderer ::-webkit-scrollbar-track, html:not([dark]) #contents.ytd-macro-markers-list-renderer, html:not([dark]) ytd-connect-gpg-dialog-renderer[dialog][dialog][dialog], html:not([dark]) ytd-gaming-account-link-setting-renderer[dialog][dialog][dialog], html:not([dark]) ytd-rich-metadata-renderer, html:not([dark]) ytd-engagement-panel-section-list-renderer[dialog] #content.ytd-engagement-panel-section-list-renderer, html:not([dark]) ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"], html:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled:hover, html:not([dark]) .navigation-button.ytd-shorts ytd-button-renderer.ytd-shorts, html:not([dark]) ytd-section-list-renderer[panel-target-id="engagement-panel-comments-section"], html:not([dark]) .ytp-autonav-endscreen-upnext-cancel-button, html:not([dark]) ytd-pdg-buy-flow-renderer[dialog][dialog][dialog], html:not([dark]) yt-confirm-dialog-renderer[dialog][dialog][dialog], html:not([dark]) yt-mealbar-promo-renderer, html:not([dark]) #action-companion-click-target > .ytd-action-companion-ad-renderer, html:not([dark]) tp-yt-paper-dialog, html:not([dark]) #icon-container.ytd-post-filter-zero-state-renderer, html:not([dark]) .ytp-sb-unsubscribe, html:not([dark]) ytd-form-popup-renderer[dialog][dialog][dialog], html:not([dark]) .expand-collapse-button.ytd-rich-shelf-renderer, html:not([dark]) .progress-bar.ytd-backstage-poll-renderer, html:not([dark]) ytd-masthead.dark .masthead-skeleton-icon, html:not([dark]) ytd-enforcement-message-view-model {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 91%) !important;
+}
+
+html:not([dark]) .tp-yt-paper-tooltip[style-target=tooltip], html:not([dark]) ytd-watch-metadata[description-collapsed]:not([skinny-mode]) #description.ytd-watch-metadata:hover, html:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal:hover, html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT], html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER], html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_REFRESH_TO_NOVEL_CHIP], html:not([dark]) ytd-guide-entry-renderer:not([active]) > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:hover, html:not([dark]) ytd-guide-entry-renderer:not([active]) > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:focus, html:not([dark]) #items.yt-multi-page-menu-section-renderer > *.yt-multi-page-menu-section-renderer:not([compact-link-style=compact-link-style-type-disclaimer]).yt-multi-page-menu-section-renderer:not([component-style=RENDER_STYLE_SIMPLE_HEADER]).yt-multi-page-menu-section-renderer:hover, html:not([dark]) yt-icon-button.ytd-masthead:hover, html:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--text:hover, html:not([dark]) ytd-notification-topbar-button-renderer.ytd-masthead:hover, html:not([dark]) ytd-macro-markers-list-item-renderer[modern][layout=MACRO_MARKERS_LIST_ITEM_RENDERER_LAYOUT_VERTICAL]:hover:not([carousel-type=MACRO_MARKERS_LIST_ITEM_RENDERER_CAROUSEL_TYPE_TEXT_ONLY]), html:not([dark]) ytd-guide-entry-renderer[active]:not(:hover), html:not([dark]) tp-yt-paper-item:focus:before, html:not([dark]) .tp-yt-paper-item.tp-yt-paper-item:focus:before, html:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--outline:hover, html:not([dark]) ytd-author-comment-badge-renderer[creator], html:not([dark]) yt-notification-action-renderer[darker-dark-theme] tp-yt-paper-toast.yt-notification-action-renderer, html:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--tonal:hover, html:not([dark]) ytd-mini-guide-entry-renderer:hover, html:not([dark]) ytd-mini-guide-entry-renderer:focus, html:not([dark]) .badge-style-type-simple.ytd-badge-supported-renderer, html:not([dark]) .ytd-banner-promo-renderer-background.ytd-banner-promo-renderer, html:not([dark]) #emojis.ytd-commentbox, html:not([dark]) #emojis ::-webkit-scrollbar, html:not([dark]) #emojis ::-webkit-scrollbar-track, html:not([dark]) ytd-playlist-panel-video-renderer[watch-color-update][can-reorder]:hover.dragging, html:not([dark]) ytd-playlist-panel-video-renderer[watch-color-update][can-reorder].dragging, html:not([dark]) ytd-playlist-panel-video-renderer[watch-color-update]:hover:not(.dragging), html:not([dark]) ytd-transcript-segment-renderer.active .segment.ytd-transcript-segment-renderer, html:not([dark]) .segment.ytd-transcript-segment-renderer:hover, html:not([dark]) .segment.ytd-transcript-segment-renderer:focus, html:not([dark]) .segment.ytd-transcript-segment-renderer:active, html:not([dark]) ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar]:hover, html:not([dark]) ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar][active]:not(:hover), html:not([dark]) span[style*="background-color: rgba(255,255,255,0.102)"], html:not([dark]) ytd-rich-metadata-renderer:hover, html:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled, html:not([dark]) ytd-macro-markers-list-item-renderer:hover, html:not([dark]) ytd-macro-markers-list-item-renderer[active], html:not([dark]) .ytp-autonav-endscreen-upnext-play-button, html:not([dark]) .ytp-autonav-endscreen-upnext-cancel-button:hover, html:not([dark]) tp-yt-paper-listbox.yt-dropdown-menu .iron-selected.yt-dropdown-menu, html:not([dark]) tp-yt-paper-listbox.yt-dropdown-menu tp-yt-paper-item.yt-dropdown-menu:hover, html:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--focused, html:not([dark]) #bar.yt-copy-link-renderer, html:not([dark]) .expand-collapse-button.ytd-rich-shelf-renderer:hover, html:not([dark]) .skeleton-bg-color.ytd-ghost-grid-renderer, html:not([dark]) ytd-thumbnail.ytd-rich-grid-media:before, html:not([dark]) ytd-playlist-thumbnail.ytd-rich-grid-media:before, html:not([dark]) #avatar.ytd-rich-grid-media, html:not([dark]) .badge-style-type-ypc.ytd-badge-supported-renderer, html:not([dark]) ytd-merch-shelf-item-renderer[item-style=link-item] .product-item.ytd-merch-shelf-item-renderer, html:not([dark]) ytd-merch-shelf-item-renderer[item-style=cta-link-item] .product-item.ytd-merch-shelf-item-renderer, html:not([dark]) html[dark] #home-page-skeleton .skeleton-bg-color, html:not([dark]) #avatar-link > #avatar.ytd-rich-grid-media {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 86%) !important;
+}
+
+html:not([dark]) .sbsb_d, html:not([dark]) ytd-menu-service-item-renderer[is-selected], html:not([dark]) tp-yt-paper-item.ytd-menu-service-item-renderer:hover, html:not([dark]) tp-yt-paper-item.ytd-menu-navigation-item-renderer:hover, html:not([dark]) .offer-overview-item.selected.ytd-sponsorships-offer-renderer, html:not([dark]) tp-yt-paper-item.ytd-menu-service-item-download-renderer:hover, html:not([dark]) #title.yt-emoji-picker-category-renderer, html:not([dark]) ytd-compact-link-renderer[compact-link-style=compact-link-style-type-settings-sidebar][active], html:not([dark]) ytd-guide-entry-renderer[active]:hover, html:not([dark]) ytd-guide-entry-renderer[active] > #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:hover, html:not([dark]) span[style*="background-color: rgba(255,255,255,0.102)"]:hover, html:not([dark]) #title.yt-emoji-picker-upsell-category-renderer, html:not([dark]) .ytp-autonav-endscreen-upnext-play-button:hover, html:not([dark]) tp-yt-paper-listbox.yt-dropdown-menu .iron-selected.yt-dropdown-menu:hover > tp-yt-paper-item, html:not([dark]) #search-panel.yt-emoji-picker-renderer, html:not([dark]) ytd-merch-shelf-item-renderer[item-style=link-item] .product-item.ytd-merch-shelf-item-renderer:hover, html:not([dark]) ytd-merch-shelf-item-renderer[item-style=cta-link-item] .product-item.ytd-merch-shelf-item-renderer:hover {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 81%) !important;
+}
+
+html:not([dark]) ytd-menu-service-item-renderer[is-selected] tp-yt-paper-item.ytd-menu-service-item-renderer:hover, html:not([dark]) #search-panel.yt-emoji-picker-renderer {
+	background-color: hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 74%) !important;
+}
+
+html:not([dark]) ytd-rich-shelf-renderer {
+	border-top: 4px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 91%) !important;
+}
+
+html:not([dark]) .gsfs, html:not([dark]) yt-notification-action-renderer[ui-refresh] #text.yt-notification-action-renderer, html:not([dark]) yt-notification-action-renderer[ui-refresh] #sub-text.yt-notification-action-renderer, html:not([dark]) .iv-card h2, html:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled, html:not([dark]) .ytp-flyout-cta .ytp-flyout-cta-headline-container, html:not([dark]) .html5-video-player a:hover, html:not([dark]) .dynamic-title-long.ytd-banner-promo-renderer, html:not([dark]) #subtitle > span[style*="color: rgb(0, 0, 0);"], html:not([dark]) .metadata-item.yt-unlimited-page-header-renderer > span[style*="color: rgb(0, 0, 0);"], html:not([dark]) .billing-info-item.yt-unlimited-page-header-renderer > span[style*="color: rgb(0, 0, 0);"], html:not([dark]) #more-offer-info-header > span[style*="color: rgb(0, 0, 0);"], html:not([dark]) .sbpqs_a, html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT][selected], html:not([dark]) yt-chip-cloud-chip-renderer[chip-style=STYLE_HOME_FILTER][selected] {
+	color: #000 !important;
+}
+
+html:not([dark]) .sbdd_b {
+	border: 1px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 74%) !important;
+}
+
+html:not([dark]) .expand-collapse-button.ytd-rich-shelf-renderer {
+	border: 4px solid hsl(env(-opera-gx-background-color-h), env(-opera-gx-background-color-s), 91%) !important;
+}
+
+html:not([dark]) .ytp-tooltip-text, html:not([dark]) #tooltip, html:not([dark]) .ytd-thumbnail-overlay-time-status-renderer, html:not([dark]) .ytd-channel-name {
+	color: #000 !important;
+}
+
+html:not([dark]) div[style*="fill: currentcolor;"] {
+	fill: #000 !important;
+}
+
+html:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--text:hover, html:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--outline:hover, html:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--tonal {
+	background-color: hsl(env(-opera-gx-accent-color-h), env(-opera-gx-accent-color-s), 86%) !important;
+}
+
+html:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--tonal:hover {
+	background-color: hsl(env(-opera-gx-accent-color-h), env(-opera-gx-accent-color-s), 81%) !important;
+}

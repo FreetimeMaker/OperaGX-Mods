@@ -1,0 +1,23 @@
+{
+	"name": "resithegoldens YouTube GX",
+   "author": "resithegolden",
+   "description": "Style YouTube to look like Opera GX",
+   "developer": {
+      "name": "resithegolden"
+   },
+   "icons": {
+      "512": "icon_512.png"
+   },
+    "manifest_version": 3,
+   "mod": {
+      "license": "info.txt",
+      "payload": {
+         "page_styles": [ {
+            "css": [ "webmodding/youtube.css" ],
+            "matches": [ "https://www.youtube.com/*" ]
+         } ]
+      },
+	        "schema_version": 1
+         },
+		          "version": "1.0"
+}
